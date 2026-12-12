@@ -3,3 +3,8 @@ result-*
 build/
 mobile/android/build/
 node_modules/
+mobile/android/build/
+mobile/android/release.keystore
+mobile/android/release.keystore.password
+windows/build/
+windows/cache/
