@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thunder Ridge Heroes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <h1 id="title" tabindex="-1">Thunder Ridge Heroes</h1>
+  <div id="art" aria-hidden="true"></div>
+  <p id="text" tabindex="-1"></p>
+  <div id="form" hidden></div>
+  <div id="timer" hidden><progress id="timerBar" max="100" value="100" aria-label="Time left"></progress> <span id="timerText"></span></div>
+  <div id="choices" role="group" aria-label="Choices"></div>
+  <nav id="bar" aria-label="Game buttons">
+    <button id="again" type="button">Hear again (R)</button>
+    <button id="menu" type="button">Menu (Escape)</button>
+    <button id="help" type="button">Help (F1)</button>
+    <button id="settings" type="button">Settings</button>
+  </nav>
+  <div id="live" class="sr" aria-live="polite"></div>
+</main>
+<script src="games.js"></script>
+<script src="audio.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

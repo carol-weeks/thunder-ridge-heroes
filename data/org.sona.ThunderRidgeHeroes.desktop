@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Thunder Ridge Heroes
+Comment=Hero adventure with 25 mini games: fighting, racing, monster trucks, superheroes, dogs and more. For blind and sighted players, ages 4 to adult.
+Exec=thunder-ridge-heroes
+Icon=org.sona.ThunderRidgeHeroes
+Terminal=false
+Categories=Game;KidsGame;ActionGame;
+Keywords=hero;superhero;racing;cars;monster truck;dog;ninja;fighting;dinosaur;accessible;blind;
